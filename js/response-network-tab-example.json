@@ -1,0 +1,282 @@
+{
+    "success": true,
+    "data": {
+        "individual_results": {
+            "2336": {
+                "has_parent": true,
+                "parent_id": 2102,
+                "parent_title": "Rockledge Truck Accident Lawyer",
+                "parent_slug": "areas-we-serve-rockledge-fl-truck-accident-lawyer",
+                "parent_translated": false,
+                "parent_translated_id": null,
+                "parent_url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                "parent_chain": [
+                    {
+                        "id": 1924,
+                        "title": "Areas We Serve",
+                        "slug": "areas-we-serve",
+                        "translated": false,
+                        "translated_id": null,
+                        "translated_slug": null,
+                        "translated_url": null,
+                        "translated_custom_permalink": null,
+                        "depth": 2,
+                        "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/",
+                        "post_type": "page",
+                        "source": "wordpress_parent",
+                        "custom_permalink": false,
+                        "url_segment": "areas-we-serve"
+                    },
+                    {
+                        "id": 2086,
+                        "title": "Rockledge Personal Injury Attorney",
+                        "slug": "rockledge-personal-injury-lawyer",
+                        "translated": false,
+                        "translated_id": null,
+                        "translated_slug": null,
+                        "translated_url": null,
+                        "translated_custom_permalink": null,
+                        "depth": 1,
+                        "url": "http:\/\/andrewpickettlaw.local\/rockledge-personal-injury-attorney\/",
+                        "post_type": "page",
+                        "source": "wordpress_parent",
+                        "custom_permalink": "rockledge-personal-injury-attorney\/",
+                        "url_segment": "rockledge-personal-injury-attorney"
+                    },
+                    {
+                        "id": 2102,
+                        "title": "Rockledge Truck Accident Lawyer",
+                        "slug": "areas-we-serve-rockledge-fl-truck-accident-lawyer",
+                        "translated": false,
+                        "translated_id": null,
+                        "translated_slug": null,
+                        "translated_url": null,
+                        "translated_custom_permalink": null,
+                        "depth": 0,
+                        "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                        "post_type": "page",
+                        "source": "wordpress_parent",
+                        "custom_permalink": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                        "url_segment": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer"
+                    }
+                ],
+                "untranslated_parents": [
+                    {
+                        "id": 1924,
+                        "title": "Areas We Serve",
+                        "slug": "areas-we-serve",
+                        "translated": false,
+                        "translated_id": null,
+                        "translated_slug": null,
+                        "translated_url": null,
+                        "translated_custom_permalink": null,
+                        "depth": 2,
+                        "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/",
+                        "post_type": "page",
+                        "source": "wordpress_parent",
+                        "custom_permalink": false,
+                        "url_segment": "areas-we-serve"
+                    },
+                    {
+                        "id": 2086,
+                        "title": "Rockledge Personal Injury Attorney",
+                        "slug": "rockledge-personal-injury-lawyer",
+                        "translated": false,
+                        "translated_id": null,
+                        "translated_slug": null,
+                        "translated_url": null,
+                        "translated_custom_permalink": null,
+                        "depth": 1,
+                        "url": "http:\/\/andrewpickettlaw.local\/rockledge-personal-injury-attorney\/",
+                        "post_type": "page",
+                        "source": "wordpress_parent",
+                        "custom_permalink": "rockledge-personal-injury-attorney\/",
+                        "url_segment": "rockledge-personal-injury-attorney"
+                    },
+                    {
+                        "id": 2102,
+                        "title": "Rockledge Truck Accident Lawyer",
+                        "slug": "areas-we-serve-rockledge-fl-truck-accident-lawyer",
+                        "translated": false,
+                        "translated_id": null,
+                        "translated_slug": null,
+                        "translated_url": null,
+                        "translated_custom_permalink": null,
+                        "depth": 0,
+                        "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                        "post_type": "page",
+                        "source": "wordpress_parent",
+                        "custom_permalink": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                        "url_segment": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer"
+                    }
+                ],
+                "needs_dependency_resolution": true,
+                "dependency_count": 3
+            }
+        },
+        "has_untranslated_parents": true,
+        "untranslated_parents": [
+            {
+                "id": 1924,
+                "title": "Areas We Serve",
+                "slug": "areas-we-serve",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 2,
+                "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": false,
+                "url_segment": "areas-we-serve"
+            },
+            {
+                "id": 2086,
+                "title": "Rockledge Personal Injury Attorney",
+                "slug": "rockledge-personal-injury-lawyer",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 1,
+                "url": "http:\/\/andrewpickettlaw.local\/rockledge-personal-injury-attorney\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": "rockledge-personal-injury-attorney\/",
+                "url_segment": "rockledge-personal-injury-attorney"
+            },
+            {
+                "id": 2102,
+                "title": "Rockledge Truck Accident Lawyer",
+                "slug": "areas-we-serve-rockledge-fl-truck-accident-lawyer",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 0,
+                "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                "url_segment": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer"
+            }
+        ],
+        "dependency_graph": {
+            "1924": {
+                "id": 1924,
+                "title": "Areas We Serve",
+                "slug": "areas-we-serve",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 2,
+                "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": false,
+                "url_segment": "areas-we-serve",
+                "children": [],
+                "required_for": [
+                    2336
+                ]
+            },
+            "2086": {
+                "id": 2086,
+                "title": "Rockledge Personal Injury Attorney",
+                "slug": "rockledge-personal-injury-lawyer",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 1,
+                "url": "http:\/\/andrewpickettlaw.local\/rockledge-personal-injury-attorney\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": "rockledge-personal-injury-attorney\/",
+                "url_segment": "rockledge-personal-injury-attorney",
+                "children": [],
+                "required_for": [
+                    2336
+                ]
+            },
+            "2102": {
+                "id": 2102,
+                "title": "Rockledge Truck Accident Lawyer",
+                "slug": "areas-we-serve-rockledge-fl-truck-accident-lawyer",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 0,
+                "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                "url_segment": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer",
+                "children": [],
+                "required_for": [
+                    2336
+                ]
+            }
+        },
+        "ordered_parents": [
+            {
+                "id": 2102,
+                "title": "Rockledge Truck Accident Lawyer",
+                "slug": "areas-we-serve-rockledge-fl-truck-accident-lawyer",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 0,
+                "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer\/",
+                "url_segment": "areas-we-serve\/rockledge-fl\/truck-accident-lawyer"
+            },
+            {
+                "id": 2086,
+                "title": "Rockledge Personal Injury Attorney",
+                "slug": "rockledge-personal-injury-lawyer",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 1,
+                "url": "http:\/\/andrewpickettlaw.local\/rockledge-personal-injury-attorney\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": "rockledge-personal-injury-attorney\/",
+                "url_segment": "rockledge-personal-injury-attorney"
+            },
+            {
+                "id": 1924,
+                "title": "Areas We Serve",
+                "slug": "areas-we-serve",
+                "translated": false,
+                "translated_id": null,
+                "translated_slug": null,
+                "translated_url": null,
+                "translated_custom_permalink": null,
+                "depth": 2,
+                "url": "http:\/\/andrewpickettlaw.local\/areas-we-serve\/",
+                "post_type": "page",
+                "source": "wordpress_parent",
+                "custom_permalink": false,
+                "url_segment": "areas-we-serve"
+            }
+        ],
+        "total_dependencies": 3
+    }
+}

@@ -1,0 +1,946 @@
+/**
+ * Menu Translations Management - CSS Styles
+ * Styling for the menu translations scanning and management interface
+ */
+
+/* ==========================================================================
+   Container and Layout
+   ========================================================================== */
+
+.cgt-menu-translations-container {
+    max-width: 100%;
+    margin: 20px 0;
+}
+
+.cgt-menu-translations-description {
+    background: #f9f9f9;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.cgt-menu-translations-description p {
+    margin: 0;
+    color: #555;
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   Filter Section
+   ========================================================================== */
+
+.cgt-filter-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.cgt-filter-form {
+    margin: 0;
+}
+
+.cgt-filter-row {
+    display: flex;
+    align-items: end;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.cgt-filter-group {
+    display: flex;
+    align-items: end;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.cgt-filter-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.cgt-filter-item {
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+}
+
+.cgt-filter-item label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1d2327;
+}
+
+.cgt-filter-item select,
+.cgt-filter-item input[type="text"] {
+    padding: 8px 12px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.cgt-filter-item select:focus,
+.cgt-filter-item input[type="text"]:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: 2px solid transparent;
+}
+
+/* Filter action buttons */
+.cgt-filter-actions .button.button-primary {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+    text-shadow: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    line-height: 1;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.cgt-filter-actions .button.button-primary:hover,
+.cgt-filter-actions .button.button-primary:focus {
+    background: #135e96;
+    border-color: #135e96;
+    color: #fff;
+}
+
+.cgt-filter-actions .button:not(.button-primary) {
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    color: #2c3338;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    line-height: 1;
+    border-radius: 3px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.cgt-filter-actions .button:not(.button-primary):hover,
+.cgt-filter-actions .button:not(.button-primary):focus {
+    background: #f0f0f1;
+    border-color: #0a4b78;
+    color: #0a4b78;
+}
+
+/* ==========================================================================
+   Menus Table and Actions
+   ========================================================================== */
+
+.cgt-menus-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.cgt-bulk-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f0f1;
+    background: #f9f9f9;
+}
+
+.cgt-bulk-actions .alignleft {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cgt-bulk-actions label {
+    margin: 0;
+    font-weight: 500;
+}
+
+.cgt-bulk-actions .button {
+    margin: 0;
+}
+
+.cgt-bulk-actions .button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Menus table styling */
+.cgt-menus-section .wp-list-table {
+    border: none;
+    border-radius: 0;
+}
+
+.cgt-menus-section .wp-list-table th,
+.cgt-menus-section .wp-list-table td {
+    padding: 12px 15px;
+    vertical-align: middle;
+}
+
+.cgt-menus-section .check-column {
+    width: 2.2em;
+    padding-left: 20px;
+}
+
+.cgt-menus-section .column-menu-name {
+    width: 25%;
+}
+
+.cgt-menus-section .column-items,
+.cgt-menus-section .column-locations,
+.cgt-menus-section .column-translations,
+.cgt-menus-section .column-scan-status {
+    width: 15%;
+}
+
+.cgt-menus-section .column-actions {
+    width: 15%;
+}
+
+/* Menu name styling */
+.menu-title {
+    font-weight: 600;
+    color: #2271b1;
+    text-decoration: none;
+}
+
+.menu-title:hover {
+    color: #135e96;
+}
+
+/* Scan status display */
+.cgt-scan-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cgt-scan-status .spinner {
+    float: none;
+    margin: 0;
+    visibility: visible;
+}
+
+.cgt-scan-status .scan-text {
+    font-size: 13px;
+}
+
+/* Translation status styles */
+.cgt-translation-status {
+    display: inline-block;
+}
+
+.cgt-translation-status .translated {
+    color: #46b450;
+}
+
+.cgt-translation-status .not-translated {
+    color: #dc3232;
+}
+
+/* Row actions styles */
+.row-actions {
+    color: #646970;
+    font-size: 13px;
+    visibility: hidden;
+    padding-top: 6px;
+}
+
+.wp-list-table tbody tr:hover .row-actions {
+    visibility: visible;
+}
+
+.row-actions span {
+    display: inline;
+}
+
+.row-actions a {
+    color: #646970;
+    text-decoration: none;
+}
+
+.row-actions a:hover {
+    color: #2271b1;
+}
+
+/* Action buttons */
+.column-actions .button {
+    margin-right: 8px;
+    margin-bottom: 4px;
+}
+
+.column-actions .button:last-child {
+    margin-right: 0;
+}
+
+/* Bulk actions button styling */
+.cgt-bulk-actions .button.button-primary {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+}
+
+.cgt-bulk-actions .button.button-primary:hover {
+    background: #135e96;
+    border-color: #135e96;
+}
+
+.cgt-bulk-actions .button.button-primary:disabled {
+    background: #c3c4c7 !important;
+    border-color: #c3c4c7 !important;
+    color: #fff !important;
+    opacity: 0.6;
+}
+
+/* No menus found */
+.no-menus-found {
+    text-align: center;
+    padding: 40px 20px;
+    color: #646970;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   Pagination Styles
+   ========================================================================== */
+
+.cgt-pagination {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #f0f0f1;
+    background: #fafafa;
+    margin-top: 0;
+}
+
+.cgt-pagination .tablenav-pages {
+    display: inline-block;
+}
+
+.cgt-pagination .pagination-links {
+    display: inline-block;
+}
+
+.cgt-pagination .pagination-links a,
+.cgt-pagination .pagination-links span {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 2px;
+    border: 1px solid #dcdcde;
+    background: #fff;
+    color: #2c3338;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1;
+    border-radius: 3px;
+    min-width: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.cgt-pagination .pagination-links a:hover,
+.cgt-pagination .pagination-links a:focus {
+    background: #f6f7f7;
+    border-color: #0a4b78;
+    color: #0a4b78;
+}
+
+.cgt-pagination .pagination-links .current {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+    font-weight: 600;
+}
+
+.cgt-pagination .pagination-links .disabled,
+.cgt-pagination .pagination-links .tablenav-pages-navspan {
+    background: #f6f7f7;
+    border-color: #dcdcde;
+    color: #a7aaad;
+    cursor: default;
+}
+
+.cgt-pagination .displaying-num {
+    color: #646970;
+    font-size: 14px;
+    font-style: italic;
+    margin-right: 15px;
+}
+
+.cgt-pagination .prev-page,
+.cgt-pagination .next-page {
+    font-size: 16px;
+    padding: 8px 10px;
+}
+
+.cgt-pagination .first-page,
+.cgt-pagination .last-page {
+    font-size: 12px;
+    padding: 8px 10px;
+}
+
+/* ==========================================================================
+   Progress and Results Sections
+   ========================================================================== */
+
+.cgt-progress-section,
+.cgt-results-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.cgt-progress-section h3,
+.cgt-results-section h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #1d2327;
+}
+
+/* Progress bar */
+.cgt-progress-bar {
+    width: 100%;
+    height: 20px;
+    background-color: #f0f0f1;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.cgt-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #00a32a, #4caf50);
+    width: 0%;
+    transition: width 0.3s ease;
+    border-radius: 10px;
+}
+
+.cgt-progress-text {
+    text-align: center;
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 15px;
+}
+
+/* Progress log */
+.cgt-progress-log {
+    max-height: 200px;
+    overflow-y: auto;
+    background: #f8f9fa;
+    border: 1px solid #e2e4e7;
+    border-radius: 4px;
+    padding: 10px;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.cgt-progress-log div {
+    margin-bottom: 2px;
+}
+
+.cgt-log-info {
+    color: #1d2327;
+}
+
+.cgt-log-success {
+    color: #00a32a;
+    font-weight: 600;
+}
+
+.cgt-log-error {
+    color: #d63638;
+    font-weight: 600;
+}
+
+/* Results summary */
+.cgt-results-summary {
+    margin-bottom: 20px;
+}
+
+.cgt-summary-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-item {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #2271b1;
+}
+
+.stat-item strong {
+    color: #1d2327;
+}
+
+.cgt-type-breakdown {
+    margin-top: 20px;
+}
+
+.cgt-type-breakdown h4 {
+    margin-bottom: 10px;
+    color: #1d2327;
+}
+
+.type-stat {
+    background: #f0f6fc;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    border-left: 3px solid #0073aa;
+}
+
+/* ==========================================================================
+   Modal Styles
+   ========================================================================== */
+
+.cgt-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.cgt-modal {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    width: 100%;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    animation: cgt-modal-appear 0.3s ease-out;
+}
+
+@keyframes cgt-modal-appear {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.cgt-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #e2e4e7;
+    background: #f9f9f9;
+    border-radius: 8px 8px 0 0;
+}
+
+.cgt-modal-header h3 {
+    margin: 0;
+    color: #1d2327;
+    font-size: 18px;
+}
+
+.cgt-modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #646970;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.cgt-modal-close:hover {
+    background: #f0f0f1;
+    color: #1d2327;
+}
+
+.cgt-modal-body {
+    padding: 20px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.cgt-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 20px;
+    border-top: 1px solid #e2e4e7;
+    background: #f9f9f9;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Translation Creation Modal specific styles */
+.cgt-creation-summary {
+    background: #f0f6fc;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border-left: 4px solid #0073aa;
+}
+
+.cgt-creation-summary p {
+    margin: 5px 0;
+    color: #1d2327;
+}
+
+.cgt-menus-list h4 {
+    margin-bottom: 15px;
+    color: #1d2327;
+}
+
+.cgt-menu-item {
+    border: 1px solid #e2e4e7;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.cgt-menu-header {
+    background: #f9f9f9;
+    padding: 15px;
+    border-bottom: 1px solid #e2e4e7;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.cgt-menu-header input[type="checkbox"] {
+    margin-top: 2px;
+}
+
+.cgt-menu-header label {
+    flex: 1;
+    margin: 0;
+    cursor: pointer;
+    line-height: 1.4;
+}
+
+.cgt-menu-details {
+    padding: 15px;
+}
+
+.cgt-language-selection label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.cgt-language-checkboxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cgt-language-checkboxes label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: normal;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Menu Management Modal specific styles */
+.cgt-management-summary {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border-left: 4px solid #2271b1;
+}
+
+.cgt-management-summary p {
+    margin: 5px 0;
+    color: #1d2327;
+}
+
+.cgt-translations-list h4 {
+    margin-bottom: 15px;
+    color: #1d2327;
+}
+
+.cgt-translation-item {
+    background: #f9f9f9;
+    border: 1px solid #e2e4e7;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cgt-translation-header {
+    flex: 1;
+}
+
+.cgt-translation-actions {
+    flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Notifications
+   ========================================================================== */
+
+.cgt-notification {
+    margin: 15px 0;
+    position: relative;
+}
+
+.cgt-notification.notice-success {
+    border-left-color: #00a32a;
+}
+
+.cgt-notification.notice-error {
+    border-left-color: #d63638;
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+@media screen and (max-width: 1024px) {
+    .cgt-filter-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+    
+    .cgt-filter-group {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .cgt-filter-actions {
+        justify-content: center;
+        margin-top: 10px;
+    }
+    
+    .cgt-filter-item {
+        min-width: auto;
+    }
+    
+    .cgt-pagination {
+        padding: 15px 10px;
+    }
+    
+    .cgt-pagination .pagination-links a,
+    .cgt-pagination .pagination-links span {
+        padding: 6px 8px;
+        font-size: 13px;
+        margin: 0 1px;
+    }
+    
+    .cgt-bulk-actions {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+    
+    .cgt-bulk-actions .alignleft {
+        justify-content: center;
+    }
+    
+    .cgt-summary-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .cgt-modal {
+        margin: 10px;
+        max-height: calc(100vh - 20px);
+    }
+    
+    .cgt-modal-header,
+    .cgt-modal-body,
+    .cgt-modal-footer {
+        padding: 15px;
+    }
+    
+    .cgt-modal-footer {
+        flex-direction: column;
+    }
+    
+    .cgt-modal-footer .button {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .cgt-menu-header {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .cgt-menu-header input[type="checkbox"] {
+        margin-top: 0;
+    }
+    
+    .cgt-language-checkboxes {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .cgt-translation-item {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    
+    /* Hide some table columns on mobile */
+    .column-items,
+    .column-locations {
+        display: none;
+    }
+    
+    .column-menu-name {
+        width: 35%;
+    }
+    
+    .column-translations {
+        width: 25%;
+    }
+    
+    .column-scan-status {
+        width: 20%;
+    }
+    
+    .column-actions {
+        width: 20%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .cgt-menus-section .wp-list-table th,
+    .cgt-menus-section .wp-list-table td {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+    
+    .column-actions .button {
+        font-size: 12px;
+        padding: 4px 8px;
+        margin-right: 4px;
+        margin-bottom: 4px;
+    }
+    
+    .cgt-filter-section,
+    .cgt-progress-section,
+    .cgt-results-section {
+        padding: 15px;
+    }
+    
+    .cgt-bulk-actions {
+        padding: 12px 15px;
+    }
+}
+
+/* ==========================================================================
+   Loading States
+   ========================================================================== */
+
+.cgt-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.cgt-loading .spinner {
+    visibility: visible;
+    float: none;
+    margin: 0 5px 0 0;
+}
+
+/* Button loading state */
+.button.cgt-loading {
+    position: relative;
+    color: transparent;
+}
+
+.button.cgt-loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 50%;
+    left: 50%;
+    margin-left: -8px;
+    margin-top: -8px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ==========================================================================
+   Accessibility
+   ========================================================================== */
+
+.sr-only {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+/* Focus styles */
+.cgt-modal-close:focus,
+.cgt-menu-checkbox:focus,
+input[type="checkbox"]:focus,
+.button:focus {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+/* High contrast support */
+@media (prefers-contrast: high) {
+    .cgt-progress-fill {
+        background: #000;
+    }
+    
+    .stat-item {
+        border-left-width: 6px;
+    }
+    
+    .type-stat {
+        border-left-width: 5px;
+    }
+}

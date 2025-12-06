@@ -1,0 +1,526 @@
+/**
+ * Language Switcher - CSS Styles
+ * Enhanced language switcher styling for multiple formats
+ */
+
+/* ==========================================================================
+   Base Language Switcher Styles
+   ========================================================================== */
+
+.cgt-language-switcher {
+    display: inline-block;
+    position: relative;
+    font-family: inherit;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.cgt-language-switcher * {
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   Size Variations
+   ========================================================================== */
+
+.cgt-size-small {
+    font-size: 12px;
+}
+
+.cgt-size-medium {
+    font-size: 14px;
+}
+
+.cgt-size-large {
+    font-size: 16px;
+}
+
+/* ==========================================================================
+   Position Variations
+   ========================================================================== */
+
+.cgt-position-horizontal {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cgt-position-vertical {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+}
+
+/* ==========================================================================
+   Buttons Format
+   ========================================================================== */
+
+.cgt-format-buttons {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cgt-format-buttons.cgt-position-vertical {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.cgt-lang-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    color: #2c3338;
+    text-decoration: none;
+    font-size: inherit;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.cgt-lang-button:hover,
+.cgt-lang-button:focus {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+    text-decoration: none;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.3);
+}
+
+/* Style variations for buttons */
+.cgt-style-minimal .cgt-lang-button {
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 4px 8px;
+}
+
+.cgt-style-minimal .cgt-lang-button:hover {
+    background: rgba(34, 113, 177, 0.1);
+    border-color: #2271b1;
+    color: #2271b1;
+}
+
+.cgt-style-compact .cgt-lang-button {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+/* ==========================================================================
+   Dropdown Format
+   ========================================================================== */
+
+.cgt-format-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.cgt-dropdown-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    color: #2c3338;
+    cursor: pointer;
+    font-size: inherit;
+    font-weight: 500;
+    min-width: 120px;
+    justify-content: space-between;
+    transition: all 0.2s ease;
+}
+
+.cgt-dropdown-trigger:hover,
+.cgt-dropdown-trigger:focus {
+    background: #f0f0f1;
+    border-color: #2271b1;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.3);
+}
+
+.cgt-dropdown-arrow {
+    font-size: 10px;
+    transition: transform 0.2s ease;
+    opacity: 0.7;
+}
+
+.cgt-format-dropdown.cgt-dropdown-open .cgt-dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+.cgt-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    margin-top: 4px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.2s ease;
+}
+
+.cgt-format-dropdown.cgt-dropdown-open .cgt-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.cgt-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    color: #2c3338;
+    text-decoration: none;
+    border-bottom: 1px solid #f0f0f1;
+    transition: background-color 0.2s ease;
+}
+
+.cgt-dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.cgt-dropdown-item:hover,
+.cgt-dropdown-item:focus {
+    background: #f6f7f7;
+    color: #2271b1;
+    text-decoration: none;
+    outline: none;
+}
+
+/* Style variations for dropdown */
+.cgt-style-minimal .cgt-dropdown-trigger {
+    background: transparent;
+    border: 1px solid transparent;
+}
+
+.cgt-style-minimal .cgt-dropdown-trigger:hover {
+    background: rgba(34, 113, 177, 0.1);
+    border-color: #2271b1;
+}
+
+/* ==========================================================================
+   Flags Format
+   ========================================================================== */
+
+.cgt-format-flags {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cgt-format-flags.cgt-position-vertical {
+    flex-direction: column;
+    align-items: center;
+}
+
+.cgt-flag-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    color: #2c3338;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.cgt-flag-link:hover,
+.cgt-flag-link:focus {
+    background: rgba(34, 113, 177, 0.1);
+    color: #2271b1;
+    text-decoration: none;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.3);
+}
+
+.cgt-flag {
+    font-size: 1.2em;
+    line-height: 1;
+}
+
+.cgt-flag-small .cgt-flag {
+    font-size: 1em;
+}
+
+.cgt-flag-medium .cgt-flag {
+    font-size: 1.2em;
+}
+
+.cgt-flag-large .cgt-flag {
+    font-size: 1.5em;
+}
+
+.cgt-flag-label {
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.cgt-no-text .cgt-flag-label {
+    display: none;
+}
+
+/* ==========================================================================
+   Links Format
+   ========================================================================== */
+
+.cgt-format-links {
+    display: inline-block;
+}
+
+.cgt-lang-link {
+    color: #2271b1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.cgt-lang-link:hover,
+.cgt-lang-link:focus {
+    color: #135e96;
+    text-decoration: underline;
+    outline: none;
+}
+
+/* Style variations for links */
+.cgt-style-minimal .cgt-lang-link {
+    font-weight: normal;
+}
+
+.cgt-style-compact .cgt-lang-link {
+    font-size: 0.9em;
+}
+
+/* ==========================================================================
+   Flag Styling
+   ========================================================================== */
+
+.cgt-with-flags .cgt-flag {
+    margin-right: 4px;
+}
+
+.cgt-no-text .cgt-lang-text,
+.cgt-no-text .cgt-current-lang {
+    display: none;
+}
+
+/* ==========================================================================
+   Menu Integration
+   ========================================================================== */
+
+.menu-item-language-switcher {
+    position: relative;
+}
+
+.menu-item-language-switcher .cgt-language-switcher {
+    margin: 0;
+}
+
+.menu-item-language-switcher .cgt-dropdown-menu {
+    z-index: 99999; /* Higher than typical menu z-index */
+}
+
+/* Navigation menu specific adjustments */
+.nav .menu-item-language-switcher .cgt-lang-button,
+.nav .menu-item-language-switcher .cgt-dropdown-trigger {
+    font-size: inherit;
+    font-family: inherit;
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+@media screen and (max-width: 768px) {
+    .cgt-language-switcher {
+        font-size: 14px;
+    }
+    
+    .cgt-format-buttons {
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    
+    .cgt-lang-button {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+    
+    .cgt-dropdown-trigger {
+        padding: 6px 10px;
+        font-size: 13px;
+        min-width: 100px;
+    }
+    
+    .cgt-dropdown-menu {
+        left: -20px;
+        right: -20px;
+    }
+    
+    .cgt-format-flags {
+        gap: 6px;
+    }
+    
+    .cgt-flag-link {
+        padding: 3px 5px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .cgt-format-buttons.cgt-position-horizontal {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+    
+    .cgt-lang-button {
+        text-align: center;
+        padding: 8px 12px;
+    }
+    
+    .cgt-dropdown-menu {
+        left: 0;
+        right: 0;
+        position: fixed;
+        top: auto;
+        bottom: 0;
+        margin: 0;
+        border-radius: 8px 8px 0 0;
+        max-height: 50vh;
+        overflow-y: auto;
+    }
+    
+    .cgt-dropdown-item {
+        padding: 12px 16px;
+        font-size: 16px;
+    }
+}
+
+/* ==========================================================================
+   Dark Mode Support
+   ========================================================================== */
+
+@media (prefers-color-scheme: dark) {
+    .cgt-lang-button {
+        background: #2c3338;
+        border-color: #4f5359;
+        color: #f0f0f1;
+    }
+    
+    .cgt-lang-button:hover,
+    .cgt-lang-button:focus {
+        background: #2271b1;
+        border-color: #2271b1;
+        color: #fff;
+    }
+    
+    .cgt-dropdown-trigger {
+        background: #2c3338;
+        border-color: #4f5359;
+        color: #f0f0f1;
+    }
+    
+    .cgt-dropdown-trigger:hover,
+    .cgt-dropdown-trigger:focus {
+        background: #1d2327;
+        border-color: #2271b1;
+    }
+    
+    .cgt-dropdown-menu {
+        background: #1d2327;
+        border-color: #4f5359;
+    }
+    
+    .cgt-dropdown-item {
+        color: #f0f0f1;
+        border-color: #3c434a;
+    }
+    
+    .cgt-dropdown-item:hover,
+    .cgt-dropdown-item:focus {
+        background: #2c3338;
+        color: #2271b1;
+    }
+    
+    .cgt-flag-link:hover,
+    .cgt-flag-link:focus {
+        background: rgba(34, 113, 177, 0.2);
+    }
+    
+    .cgt-lang-link {
+        color: #72aee6;
+    }
+    
+    .cgt-lang-link:hover,
+    .cgt-lang-link:focus {
+        color: #96c5f3;
+    }
+}
+
+/* ==========================================================================
+   High Contrast Support
+   ========================================================================== */
+
+@media (prefers-contrast: high) {
+    .cgt-lang-button,
+    .cgt-dropdown-trigger {
+        border-width: 2px;
+    }
+    
+    .cgt-lang-button:focus,
+    .cgt-dropdown-trigger:focus {
+        box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.5);
+    }
+    
+    .cgt-dropdown-menu {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        border-width: 2px;
+    }
+}
+
+/* ==========================================================================
+   Reduced Motion Support
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .cgt-lang-button,
+    .cgt-dropdown-trigger,
+    .cgt-dropdown-menu,
+    .cgt-dropdown-arrow,
+    .cgt-flag-link,
+    .cgt-lang-link {
+        transition: none;
+    }
+    
+    .cgt-dropdown-menu {
+        transform: none;
+    }
+    
+    .cgt-format-dropdown.cgt-dropdown-open .cgt-dropdown-menu {
+        transform: none;
+    }
+}
+
+/* ==========================================================================
+   Print Styles
+   ========================================================================== */
+
+@media print {
+    .cgt-language-switcher {
+        display: none;
+    }
+}

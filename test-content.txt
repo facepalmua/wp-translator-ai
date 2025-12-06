@@ -1,0 +1,22 @@
+<!-- wp:heading -->
+<h2>Welcome to Our Website</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>This is a sample paragraph with some text that needs to be translated. We offer excellent services to our customers.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul>
+<li>First item in the list</li>
+<li>Second item with more details</li>
+<li>Third and final item</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote">
+<p>"Quality is not an act, it is a habit."</p>
+<cite>Aristotle</cite>
+</blockquote>
+<!-- /wp:quote -->
